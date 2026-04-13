@@ -1,0 +1,110 @@
+{
+  "habilidades": {
+    "Localizar": {
+      "descripcion": "Esta habilidad consiste en identificar, reconocer y extraer información textual de la lectura. Implica que quien lee realice como tarea lectora la discriminación e identificación de información explícita en el texto.",
+      "tareas_lectoras": [
+        {
+          "id": "a",
+          "descripcion": "Extraer información explícita del texto."
+        },
+        {
+          "id": "b",
+          "descripcion": "Identificar información explícita formulada a través de sinónimos y de paráfrasis."
+        }
+      ]
+    },
+    "Interpretar": {
+      "descripcion": "Esta habilidad consiste en establecer significados a partir de la(s) relación(es) entre las diferentes partes del texto. Implica que quien lee relacione los componentes que pueden estar ubicados en la misma sección o en diferentes párrafos.",
+      "tareas_lectoras": [
+        {
+          "id": "c",
+          "descripcion": "Establecer la relación (problema / solución, categoría / ejemplo, causa / consecuencia, etc.) entre distintas partes o entre distintas informaciones de un texto."
+        },
+        {
+          "id": "d",
+          "descripcion": "Elaborar inferencias sobre el significado local y global del texto a partir de marcas textuales."
+        },
+        {
+          "id": "e",
+          "descripcion": "Determinar el significado de una parte, párrafo, sección o de la globalidad del texto."
+        },
+        {
+          "id": "f",
+          "descripcion": "Sintetizar las ideas centrales de una sección o del texto."
+        },
+        {
+          "id": "g",
+          "descripcion": "Identificar la jerarquía de las ideas de una parte del texto."
+        },
+        {
+          "id": "h",
+          "descripcion": "Reconocer la función de un elemento textual (ejemplos, citas, figuras retóricas, etc.)."
+        }
+      ]
+    },
+    "Evaluar": {
+      "descripcion": "Esta habilidad consiste en reflexionar y juzgar o valorar el texto, a partir del análisis de su forma o de su contenido, estableciendo relaciones entre el texto, su contexto y la posición que adopta el emisor o emisora frente a este.",
+      "tareas_lectoras": [
+        {
+          "id": "i",
+          "descripcion": "Determinar la intención comunicativa del emisor(a) o narrador(a) en función del destinatario."
+        },
+        {
+          "id": "j",
+          "descripcion": "Juzgar la información presente en el texto (como la calidad, pertinencia, suficiencia o consistencia)."
+        },
+        {
+          "id": "k",
+          "descripcion": "Juzgar la forma en relación con la información del texto (como el registro, estructura, propósito, pertinencia o calidad)."
+        },
+        {
+          "id": "l",
+          "descripcion": "Calificar la posición, actitud o tono del emisor(a) o narrador(a) respecto de un elemento, idea o del texto completo."
+        },
+        {
+          "id": "m",
+          "descripcion": "Valorar la pertinencia de los recursos lingüísticos y no lingüísticos (imagen, color, tipografía, disposición gráfica)."
+        },
+        {
+          "id": "n",
+          "descripcion": "Valorar la información textual en relación con nuevos contextos."
+        }
+      ]
+    }
+  },
+  "conocimientos": {
+    "textos_no_literarios": [
+      "1. La información relevante para el sentido de la lectura.",
+      "2. El o los temas e ideas principales presentes en la lectura.",
+      "3. Las ideas que se entregan para apoyar una información de la lectura.",
+      "4. La tesis y la manera en que se presenta en la lectura.",
+      "5. Los argumentos que sostienen la tesis de la lectura.",
+      "6. Las ideologías, creencias y puntos de vista, o la manera en que se abordan en la lectura.",
+      "7. La organización de las ideas en la lectura.",
+      "8. Las relaciones entre las ideas para construir razonamientos.",
+      "9. La distinción entre hechos y opiniones presentados en la lectura.",
+      "10. Los propósitos e intenciones de la lectura.",
+      "11. Los recursos lingüísticos y retóricos (uso de imperativo, figuras literarias, expresiones populares, modalizaciones, citas, intertextualidad, oraciones dubitativas, preguntas retóricas, oraciones desiderativas, etc.) para la construcción del sentido de la lectura.",
+      "12. Los recursos no lingüísticos (elementos tipográficos como negritas o cursivas; visuales como imágenes, disposición gráfica, tablas, mapas o diagramas, etc.) para la construcción del sentido de la lectura.",
+      "13. Las estrategias utilizadas en la lectura (humor, presencia de estereotipos, prejuicios, o apelación a los sentimientos, etc.).",
+      "14. Las fallas en la argumentación (exageración, estereotipos, prejuicios, generalizaciones, descalificaciones personales, etc.).",
+      "15. La perspectiva adoptada sobre el tema de la lectura.",
+      "16. Los elementos de la lectura que dificultan la comprensión (pérdida de los referentes, vocabulario desconocido, inconsistencias entre la información de la lectura y los propios conocimientos, etc.) o la manera en que se podría solucionar.",
+      "17. La suficiencia, validez y confiabilidad de la información, o la relación de la lectura con nuevos textos y contextos."
+    ],
+    "textos_literarios": [
+      "1. La información relevante para el sentido del relato.",
+      "2. La evolución, acciones, características, motivaciones, convicciones y dilemas de los personajes, y las relaciones que establecen entre ellos.",
+      "3. Las características del tiempo y el espacio para la construcción del sentido del relato.",
+      "4. Las creencias o prejuicios presentes en el relato, o el modo en que son abordados.",
+      "5. El o los temas presentes en el relato, o la manera en que son abordados.",
+      "6. El conflicto o problema humano que se expresa a través del relato.",
+      "7. La relación de una parte del relato con su totalidad.",
+      "8. Los recursos literarios (orden de los acontecimientos; narración en primera, segunda o tercera persona; historias paralelas; saltos temporales; caja china; etc.) en el relato.",
+      "9. Los símbolos y tópicos literarios presentes en el relato.",
+      "10. Los personajes tipo (por ejemplo, el pícaro, el avaro, el seductor, la madrastra, etc.), características, estereotipos o el modo en que se presentan en el relato.",
+      "11. La influencia de la visión o perspectiva del narrador en el relato.",
+      "12. La relación del relato con otros textos y contextos."
+    ]
+  }
+}
